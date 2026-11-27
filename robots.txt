@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mulukanoorvarun.github.io/vaultix-website/sitemap.xml
