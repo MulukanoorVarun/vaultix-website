@@ -1,0 +1,22 @@
+const svg = (d) => `<svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+export const ICON = {
+  key: svg('<circle cx="8" cy="15" r="4.2"/><path d="m11.200 11.800 8.300-8.300M16.500 6.500l3 3M13.800 9.200l2 2"/>'),
+  offline: svg('<rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M10.500 18.500h3M10 11.500l1.500 1.500 3-3.200"/>'),
+  timer: svg('<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.600 1.600M9.500 2h5"/>'),
+  fill: svg('<rect x="3" y="7" width="18" height="10" rx="3"/><path d="M7 10v4M11 12h.01M14 12h.01M17 12h.01"/>'),
+  card: svg('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/>'),
+  doc: svg('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'),
+  note: svg('<path d="M5 4h14v11l-5 5H5z"/><path d="M14 20v-5h5M9 9h6M9 13h3"/>'),
+  photo: svg('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/>'),
+  radar: svg('<path d="M4.500 17a9 9 0 1 1 15 0"/><path d="m12 13 4-4.500"/><circle cx="12" cy="13" r="1.300"/>'),
+  swap: svg('<path d="M4 8h13l-3.500-3.500M20 16H7l3.500 3.500"/>'),
+  mic: svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/>'),
+  dice: svg('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8.500 8.500h.01M15.500 8.500h.01M12 12h.01M8.500 15.500h.01M15.500 15.500h.01"/>'),
+  arrow: svg('<path d="M5 12h14M13 6l6 6-6 6"/>'),
+  mail: svg('<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>'),
+  copy: svg('<rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>'),
+  refresh: svg('<path d="M20 11a8 8 0 0 0-14.700-4.400L4 8M4 4v4h4M4 13a8 8 0 0 0 14.700 4.400L20 16M20 20v-4h-4"/>'),
+  sun: svg('<circle cx="12" cy="12" r="4.500"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/>'),
+  moon: svg('<path d="M20 14.500A8.500 8.500 0 1 1 9.500 4 7 7 0 0 0 20 14.500z"/>'),
+  menu: svg('<path d="M4 7h16M4 12h16M4 17h16"/>'),
+};

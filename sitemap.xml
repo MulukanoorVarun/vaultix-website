@@ -1,21 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mulukanoorvarun.github.io/vaultix-website/</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://mulukanoorvarun.github.io/vaultix-website/privacy-policy.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://mulukanoorvarun.github.io/vaultix-website/terms-of-service.html</loc>
-    <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/password-manager/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/autofill/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/authenticator/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/security-center/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/offline-password-manager/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/backup-and-import/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/digital-wallet/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/document-vault/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/secure-notes/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/private-photo-vault/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/features/voice-assistant/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/password-generator/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/what-is-a-password-manager/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/what-is-a-password-manager.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/how-to-create-strong-passwords/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/how-to-create-strong-passwords.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/why-reusing-passwords-is-dangerous/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/why-reusing-passwords-is-dangerous.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/how-to-protect-your-accounts/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/how-to-protect-your-accounts.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/managing-multiple-passwords/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/managing-multiple-passwords.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/why-use-a-password-manager/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/why-use-a-password-manager.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/password-manager-vs-browser/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/password-manager-vs-browser.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/how-to-choose-a-password-manager/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/how-to-choose-a-password-manager.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/what-makes-a-password-vault-secure/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/what-makes-a-password-vault-secure.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/blog/improve-online-privacy/</loc><lastmod>2026-12-28</lastmod><image:image><image:loc>https://mulukanoorvarun.github.io/vaultix-website/assets/covers/improve-online-privacy.jpg</image:loc></image:image></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/security/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/about/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/faq/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/support/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/privacy-policy.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/terms-of-service.html</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mulukanoorvarun.github.io/vaultix-website/download/</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>

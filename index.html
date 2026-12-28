@@ -1,572 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vaultix — Offline Password Manager, Authenticator &amp; Private Vault</title>
-  <meta name="description" content="Vaultix keeps your passwords, 2FA codes, cards, IDs, documents, notes and private photos encrypted with AES-256 on your Android phone. Fingerprint unlock, autofill, leak check. No account needed.">
-  <meta name="keywords" content="Vaultix, password manager, offline password manager, authenticator app, 2FA, TOTP, password generator, secure notes, document vault, private photo vault, card wallet, Android autofill">
-  <meta name="author" content="Vaultix">
-  <meta name="theme-color" content="#05080f">
-  <link rel="canonical" href="https://mulukanoorvarun.github.io/vaultix-website/">
-
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Vaultix">
-  <meta property="og:url" content="https://mulukanoorvarun.github.io/vaultix-website/">
-  <meta property="og:title" content="Vaultix — All your passwords, one secure vault">
-  <meta property="og:description" content="Passwords, 2FA codes, cards, IDs, documents and private photos, encrypted with AES-256 right on your phone.">
-  <meta property="og:image" content="https://mulukanoorvarun.github.io/vaultix-website/assets/images/og-image.png">
-  <meta property="og:image:width" content="1024">
-  <meta property="og:image:height" content="500">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vaultix — All your passwords, one secure vault">
-  <meta name="twitter:description" content="Offline password manager with built-in authenticator, card &amp; ID wallet and private photo vault.">
-  <meta name="twitter:image" content="https://mulukanoorvarun.github.io/vaultix-website/assets/images/og-image.png">
-
-  <link rel="icon" type="image/png" href="assets/logos/logo.png">
-  <link rel="apple-touch-icon" href="assets/logos/logo.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Vaultix: Password Manager",
-    "operatingSystem": "Android",
-    "applicationCategory": "SecurityApplication",
-    "description": "Offline password manager with authenticator, password generator, secure notes, document vault, card and ID wallet and private photo vault.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "url": "https://mulukanoorvarun.github.io/vaultix-website/"
-  }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-aB5Cp096Req+pmaD//MCbO/2KOlDz8bBCLUOT4kVpsY='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Vaultix: Password Manager That Stays on Your Phone</title>
+<meta name="description" content="Vaultix is a password manager that keeps your vault on your Android phone. Logins, 2FA codes, cards and documents, encrypted. No account needed.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://mulukanoorvarun.github.io/vaultix-website/">
+<meta property="og:site_name" content="Vaultix">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vaultix: Password Manager That Stays on Your Phone">
+<meta property="og:description" content="Vaultix is a password manager that keeps your vault on your Android phone. Logins, 2FA codes, cards and documents, encrypted. No account needed.">
+<meta property="og:url" content="https://mulukanoorvarun.github.io/vaultix-website/">
+<meta property="og:image" content="https://mulukanoorvarun.github.io/vaultix-website/assets/images/og-vaultix.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vaultix, the password manager that stays on your phone">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vaultix: Password Manager That Stays on Your Phone">
+<meta name="twitter:description" content="Vaultix is a password manager that keeps your vault on your Android phone. Logins, 2FA codes, cards and documents, encrypted. No account needed.">
+<meta name="twitter:image" content="https://mulukanoorvarun.github.io/vaultix-website/assets/images/og-vaultix.jpg">
+<meta name="twitter:image:alt" content="Vaultix, the password manager that stays on your phone">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0B1022">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Vaultix blog" href="feed.xml">
+<script>(function(d){d.classList.add('js');try{var t=localStorage.getItem('vaultix_theme');if(t)d.setAttribute('data-theme',t)}catch(e){}})(document.documentElement)</script>
+<link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.min.css?v=1d1b2847">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mulukanoorvarun.github.io/vaultix-website/#organization","name":"Vaultix","url":"https://mulukanoorvarun.github.io/vaultix-website/","logo":{"@type":"ImageObject","url":"https://mulukanoorvarun.github.io/vaultix-website/assets/icons/icon-512.png","width":512,"height":512},"email":"appdev.varun@gmail.com","founder":{"@type":"Person","name":"Varun Mulukanoor"}},{"@type":"WebSite","@id":"https://mulukanoorvarun.github.io/vaultix-website/#website","url":"https://mulukanoorvarun.github.io/vaultix-website/","name":"Vaultix","alternateName":"Vaultix: Password Manager","inLanguage":"en","publisher":{"@id":"https://mulukanoorvarun.github.io/vaultix-website/#organization"}},{"@type":"WebPage","@id":"https://mulukanoorvarun.github.io/vaultix-website/#webpage","url":"https://mulukanoorvarun.github.io/vaultix-website/","name":"Vaultix: Password Manager That Stays on Your Phone","description":"Vaultix is a password manager that keeps your vault on your Android phone. Logins, 2FA codes, cards and documents, encrypted. No account needed.","inLanguage":"en","isPartOf":{"@id":"https://mulukanoorvarun.github.io/vaultix-website/#website"},"publisher":{"@id":"https://mulukanoorvarun.github.io/vaultix-website/#organization"},"dateModified":"2026-12-28","about":{"@id":"https://mulukanoorvarun.github.io/vaultix-website/#app"}},{"@type":"SoftwareApplication","@id":"https://mulukanoorvarun.github.io/vaultix-website/#app","name":"Vaultix: Password Manager","applicationCategory":"SecurityApplication","operatingSystem":"Android 7.0 or later","url":"https://mulukanoorvarun.github.io/vaultix-website/","description":"Vaultix is a password manager that keeps your vault on your Android phone. Logins, 2FA codes, cards and documents, encrypted. No account needed.","image":"https://mulukanoorvarun.github.io/vaultix-website/assets/icons/icon-512.png","screenshot":["https://mulukanoorvarun.github.io/vaultix-website/assets/screens/home-544.webp","https://mulukanoorvarun.github.io/vaultix-website/assets/screens/vault-544.webp","https://mulukanoorvarun.github.io/vaultix-website/assets/screens/authenticator-544.webp","https://mulukanoorvarun.github.io/vaultix-website/assets/screens/generator-544.webp","https://mulukanoorvarun.github.io/vaultix-website/assets/screens/documents-544.webp","https://mulukanoorvarun.github.io/vaultix-website/assets/screens/notes-544.webp"],"featureList":["Password manager","Autofill","Two-factor authenticator","Security Center","Offline password manager","Backup and import","Card and ID wallet","Document vault","Secure notes","Private photo vault","Vexa voice assistant","Password generator"],"publisher":{"@id":"https://mulukanoorvarun.github.io/vaultix-website/#organization"}}]}</script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top night">
+<div class="container top-in"><a href="./" class="brand"><img src="assets/icons/logo-96.webp" width="36" height="36" alt="">Vaultix</a>
+<nav class="nav" aria-label="Main"><a href="features/">Features</a><a href="security/">Security</a><a href="password-generator/">Password generator</a><a href="blog/">Blog</a><a href="faq/">Help</a></nav>
+<button class="icon-btn" id="theme" type="button" aria-label="Switch between light and dark theme" hidden><span class="to-light"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg></span><span class="to-dark"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 1 1 9.500 4 7 7 0 0 0 20 14.500z"/></svg></span></button>
+<a class="btn btn-main btn-sm top-cta" href="download/" data-cta="home-top">Get Vaultix for Android</a>
+<details class="drawer"><summary class="icon-btn" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav aria-label="Menu"><a href="features/">Features</a><a href="security/">Security</a><a href="password-generator/">Password generator</a><a href="blog/">Blog</a><a href="faq/">Help</a><a href="about/">About</a><a href="support/">Support</a><a class="btn btn-main" href="download/" data-cta="home-menu">Get Vaultix for Android</a></nav></details>
+</div>
+</header>
+<main id="main">
 
-  <!-- Icon sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="scoreGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
-    </defs>
-    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.4" fill="currentColor"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
-    <symbol id="i-finger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 6.5A7.5 7.5 0 0 1 19.5 12v1.5"/><path d="M4.5 10.5a7.5 7.5 0 0 0-.2 2"/><path d="M8 19.5c.6-1.4 1-3 1-4.5v-3a3 3 0 0 1 6 0v1.5"/><path d="M12 12v3c0 2.4-.6 4.6-1.7 6.5"/><path d="M15 16.5c0 1.6-.3 3.2-.8 4.5"/><path d="M18.6 17a14 14 0 0 1-.6 3"/></symbol>
-    <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3M14 9l2 2"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5" opacity=".35"/><path d="m8 12.5 2.7 2.7L16.5 9.5"/></symbol>
-    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
-    <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.7-4.4L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.7 4.4L20 16"/><path d="M20 20v-4h-4"/></symbol>
-    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
-    <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></symbol>
-    <symbol id="i-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
-    <symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18.5 5.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
-    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></symbol>
-    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
-    <symbol id="i-note" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v11l-5 5H5z"/><path d="M14 20v-5h5M9 9h6M9 13h3"/></symbol>
-    <symbol id="i-import" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
-    <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
-    <symbol id="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6 0 9.5 7 9.5 7a17 17 0 0 1-3 3.8M6.6 6.6C3.9 8.3 2.5 12 2.5 12S6 19 12 19a9.8 9.8 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></symbol>
-    <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 11h6M9 15h4"/></symbol>
-    <symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a5 5 0 1 1 .9-9.9A6 6 0 0 1 19 10a4 4 0 0 1-1 8H7Z"/><path d="M12 11v5m-2-2 2 2 2-2"/></symbol>
-    <symbol id="i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 4-2.4M19 13a10 10 0 0 0-2.6-1.8M2 9a15 15 0 0 1 4.2-2.6M22 9a15 15 0 0 0-11-4"/><circle cx="12" cy="20" r="1" fill="currentColor"/></symbol>
-    <symbol id="i-user-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M3 21a7 7 0 0 1 11-5.7M16 16l5 5m0-5-5 5"/></symbol>
-    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.5-7.5-10A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7.5 3c0 5.5-7.5 10-7.5 10Z"/></symbol>
-    <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18a9 9 0 1 1 16 0"/><path d="m12 14 4-5"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></symbol>
-    <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM20 14v.01M20 20h-3M14 20v.01"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><path fill="#34A853" d="M3.6 2.2c-.3.3-.4.7-.4 1.3v17c0 .6.1 1 .4 1.3l.1.1 9.5-9.5v-.2L3.7 2.1z"/><path fill="#FBBC04" d="m16.4 15.6-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.1z"/><path fill="#EA4335" d="m16.5 15.5-3.3-3.2-9.6 9.5c.4.4.9.4 1.6.1l11.3-6.4"/><path fill="#4285F4" d="M16.5 9.1 5.2 2.7c-.7-.4-1.3-.3-1.6.1l9.6 9.5z"/></symbol>
-  </svg>
+<section class="hero night">
+<div class="container hero-grid">
+<div class="hero-copy">
+<h1>The password manager that stays on your phone</h1>
+<p class="lede">Vaultix keeps your logins, two-factor codes, cards and documents in one encrypted vault. It opens with your fingerprint, and there’s no account to create.</p>
+<div class="actions"><a class="btn btn-main" href="download/" data-cta="home-hero">Get Vaultix for Android</a><a class="btn btn-line" href="security/">See how it protects you</a></div>
+<p class="fine">Free plan and optional Pro. For Android 7.0 and newer.</p>
+</div>
+<div class="hero-art"><svg class="dial" viewBox="0 0 1000 1000" fill="none" stroke="currentColor" aria-hidden="true"><path d="M529.8 26.9L530.9 9.0M559.4 29.7L561.7 11.9M588.8 34.4L592.2 16.7M617.9 40.9L622.4 23.5M642.8 60.6L652.0 32.1M674.5 59.3L681.1 42.5M701.8 71.1L709.5 54.8M728.4 84.6L737.0 68.9M754.0 99.8L763.6 84.6M802.1 134.8L813.6 120.9M824.5 154.5L836.8 141.3M845.5 175.5L858.7 163.2M865.2 197.9L879.1 186.4M873.8 228.4L898.0 210.8M900.2 246.0L915.4 236.4M915.4 271.6L931.1 263.0M928.9 298.2L945.2 290.5M940.7 325.5L957.5 318.9M959.1 382.1L976.5 377.6M965.6 411.2L983.3 407.8M970.3 440.6L988.1 438.3M973.1 470.2L991.0 469.1M962.0 500.0L992.0 500.0M973.1 529.8L991.0 530.9M970.3 559.4L988.1 561.7M965.6 588.8L983.3 592.2M959.1 617.9L976.5 622.4M940.7 674.5L957.5 681.1M928.9 701.8L945.2 709.5M915.4 728.4L931.1 737.0M900.2 754.0L915.4 763.6M873.8 771.6L898.0 789.2M865.2 802.1L879.1 813.6M845.5 824.5L858.7 836.8M824.5 845.5L836.8 858.7M802.1 865.2L813.6 879.1M754.0 900.2L763.6 915.4M728.4 915.4L737.0 931.1M701.8 928.9L709.5 945.2M674.5 940.7L681.1 957.5M642.8 939.4L652.0 967.9M617.9 959.1L622.4 976.5M588.8 965.6L592.2 983.3M559.4 970.3L561.7 988.1M529.8 973.1L530.9 991.0M470.2 973.1L469.1 991.0M440.6 970.3L438.3 988.1M411.2 965.6L407.8 983.3M382.1 959.1L377.6 976.5M357.2 939.4L348.0 967.9M325.5 940.7L318.9 957.5M298.2 928.9L290.5 945.2M271.6 915.4L263.0 931.1M246.0 900.2L236.4 915.4M197.9 865.2L186.4 879.1M175.5 845.5L163.2 858.7M154.5 824.5L141.3 836.8M134.8 802.1L120.9 813.6M126.2 771.6L102.0 789.2M99.8 754.0L84.6 763.6M84.6 728.4L68.9 737.0M71.1 701.8L54.8 709.5M59.3 674.5L42.5 681.1M40.9 617.9L23.5 622.4M34.4 588.8L16.7 592.2M29.7 559.4L11.9 561.7M26.9 529.8L9.0 530.9M38.0 500.0L8.0 500.0M26.9 470.2L9.0 469.1M29.7 440.6L11.9 438.3M34.4 411.2L16.7 407.8M40.9 382.1L23.5 377.6M59.3 325.5L42.5 318.9M71.1 298.2L54.8 290.5M84.6 271.6L68.9 263.0M99.8 246.0L84.6 236.4M126.2 228.4L102.0 210.8M134.8 197.9L120.9 186.4M154.5 175.5L141.3 163.2M175.5 154.5L163.2 141.3M197.9 134.8L186.4 120.9M246.0 99.8L236.4 84.6M271.6 84.6L263.0 68.9M298.2 71.1L290.5 54.8M325.5 59.3L318.9 42.5M357.2 60.6L348.0 32.1M382.1 40.9L377.6 23.5M411.2 34.4L407.8 16.7M440.6 29.7L438.3 11.9M470.2 26.9L469.1 9.0" stroke-width="2"/><path d="M500.0 60.0L500.0 8.0M758.6 144.0L789.2 102.0M918.5 364.0L967.9 348.0M918.5 636.0L967.9 652.0M758.6 856.0L789.2 898.0M500.0 940.0L500.0 992.0M241.4 856.0L210.8 898.0M81.5 636.0L32.1 652.0M81.5 364.0L32.1 348.0M241.4 144.0L210.8 102.0" stroke-width="5"/><circle cx="500" cy="500" r="405" stroke-width="1.5"/></svg>
+<div class="phones"><img class="phone back" src="assets/screens/authenticator-544.webp" srcset="assets/screens/authenticator-272.webp 272w, assets/screens/authenticator-544.webp 544w" sizes="(max-width: 640px) 40vw, 250px" width="544" height="1117" alt="Vaultix authenticator showing two-factor codes with countdown rings" decoding="async"><img class="phone front" src="assets/screens/home-544.webp" srcset="assets/screens/home-272.webp 272w, assets/screens/home-544.webp 544w" sizes="(max-width: 640px) 56vw, 300px" width="544" height="1117" alt="Vaultix home screen with a vault health score, quick actions and two-factor codes" fetchpriority="high" decoding="async"></div></div>
+</div>
+</section>
 
-  <div class="ambient" aria-hidden="true"><div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div></div>
+<section class="section" id="sealed">
+<div class="container seal">
+<div>
+<h2>Watch a password get sealed</h2>
+<p>This is the same kind of encryption that Vaultix uses, AES-256-GCM, running in your browser right now. Type something made up. Nothing you type leaves this page.</p>
+<label class="field"><span>Made-up password</span><input id="seal-in" type="text" value="monsoon-tea-47" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+<button class="btn btn-soft" id="seal-again" type="button" hidden><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.700-4.400L4 8M4 4v4h4M4 13a8 8 0 0 0 14.700 4.400L20 16M20 20v-4h-4"/></svg> Seal it again</button>
+</div>
+<div class="seal-out" id="seal-out" aria-live="off">
+<div><h3>Nonce</h3><code data-part="nonce">6a6d 2722 8132 03d0 db0e fb89</code><p>A fresh random number each time, so the same password never looks the same twice.</p></div>
+<div><h3>Tag</h3><code data-part="tag">a607 991d c175 3194 3a47 6643 6102 9c7d</code><p>Shows whether anyone has changed the data.</p></div>
+<div class="is-text"><h3>Your password, encrypted</h3><code data-part="text">089c 9b6a 1643 2282 9c84 1d76 829b</code><p>Useless without the key, which Vaultix keeps on your phone.</p></div>
+</div>
+</div>
+</section>
 
-  <header class="site-header" id="top">
-    <div class="container nav">
-      <a href="index.html" class="brand" aria-label="Vaultix home">
-        <img src="assets/logos/logo.png" alt="" width="36" height="36">
-        <span>Vaultix</span>
-      </a>
-      <nav aria-label="Main">
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#security">Security</a></li>
-          <li><a href="#showcase">App</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-      </nav>
-      <div class="nav-cta">
-        <a href="#download" class="btn btn-primary btn-sm">Get Vaultix</a>
-        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
-      </div>
-    </div>
-  </header>
-  <div class="mobile-menu" id="mobile-menu">
-    <a href="#about">About</a>
-    <a href="#features">Features</a>
-    <a href="#security">Security</a>
-    <a href="#showcase">App</a>
-    <a href="#faq">FAQ</a>
-    <a href="#download" class="btn btn-primary">Get Vaultix</a>
-  </div>
+<section class="section" id="features">
+<div class="container">
+<h2 class="wide-title">One place for the things you’d hate to lose</h2>
+<div class="rows">
+<article class="feature-row"><div class="row-copy"><h3>Sign in without remembering anything</h3><p>Save as many logins as you like. Tap a sign-in box, unlock with your fingerprint and Vaultix fills in the right one, in apps and in browsers.</p><p class="links"><a href="features/password-manager/">Password manager</a><a href="features/autofill/">Autofill</a></p></div><div class="row-art"><img class="phone" src="assets/screens/vault-544.webp" srcset="assets/screens/vault-272.webp 272w, assets/screens/vault-544.webp 544w" sizes="(max-width: 640px) 62vw, 272px" width="544" height="1117" alt="A saved login in Vaultix with its hidden password and two-factor code" loading="lazy" decoding="async"></div></article>
+<article class="feature-row flip"><div class="row-copy"><h3>Know which passwords to fix first</h3><p>The Security Center finds weak, reused and old passwords. Turn on the leak check to compare them with known breaches, without sending the passwords themselves.</p><p class="links"><a href="features/security-center/">Security Center</a><a href="password-generator/">Free password generator</a></p></div><div class="row-art"><img class="phone" src="assets/screens/home-544.webp" srcset="assets/screens/home-272.webp 272w, assets/screens/home-544.webp 544w" sizes="(max-width: 640px) 62vw, 272px" width="544" height="1117" alt="Vault health score of 83 with counts of strong, weak and reused passwords" loading="lazy" decoding="async"></div></article>
+<article class="feature-row"><div class="row-copy"><h3>Papers and IDs, minus the paper</h3><p>Encrypt PDFs and scans, and keep card, passport, PAN and Aadhaar details where you can find them. Each one opens only after you unlock.</p><p class="links"><a href="features/document-vault/">Document vault</a><a href="features/digital-wallet/">Card and ID wallet</a></p></div><div class="row-art"><img class="phone" src="assets/screens/documents-544.webp" srcset="assets/screens/documents-272.webp 272w, assets/screens/documents-544.webp 544w" sizes="(max-width: 640px) 62vw, 272px" width="544" height="1117" alt="Encrypted documents in Vaultix sorted by category" loading="lazy" decoding="async"></div></article>
+</div>
+<h3 class="also">Also in Vaultix</h3>
+<ul class="index"><li><a href="features/authenticator/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.600 1.600M9.500 2h5"/></svg><span><strong>Two-factor authenticator</strong>Scan a QR code and get 6-digit codes, linked to the right login.</span></a></li><li><a href="features/offline-password-manager/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M10.500 18.500h3M10 11.500l1.500 1.500 3-3.200"/></svg><span><strong>Offline password manager</strong>Your vault works with no signal. We don't run a server that stores it.</span></a></li><li><a href="features/backup-and-import/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3.500-3.500M20 16H7l3.500 3.500"/></svg><span><strong>Backup and import</strong>Import from browsers and other managers. Back up to your own Google Drive.</span></a></li><li><a href="features/secure-notes/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v11l-5 5H5z"/><path d="M14 20v-5h5M9 9h6M9 13h3"/></svg><span><strong>Secure notes</strong>Recovery codes and private text, encrypted and sorted in folders.</span></a></li><li><a href="features/private-photo-vault/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span><strong>Private photo vault</strong>Move photos and videos out of the gallery into an encrypted vault.</span></a></li><li><a href="features/voice-assistant/"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></svg><span><strong>Vexa voice assistant</strong>Open screens, start notes and add logins by asking in English.</span></a></li></ul>
+</div>
+</section>
 
-  <main id="main">
-    <!-- ================= HERO ================= -->
-    <section class="hero" id="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow reveal"><svg><use href="#i-lock"/></svg> Offline password manager</span>
-          <h1 class="reveal" style="--d:.08s">
-            <span class="line">Your digital life,</span>
-            <span class="line grad-text">locked in your pocket.</span>
-          </h1>
-          <p class="lead reveal" style="--d:.16s">Passwords, 2FA codes, cards, IDs, documents and private photos, encrypted with AES-256 on your phone and opened with your fingerprint. No account. No Vaultix servers.</p>
-          <div class="hero-actions reveal" style="--d:.24s">
-            <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.vaultix.password.docs.vault" target="_blank" rel="noopener">
-              <svg aria-hidden="true"><use href="#i-play"/></svg>
-              <span><small>Get it on</small><strong>Google Play</strong></span>
-            </a>
-            <a class="btn btn-ghost" href="#features">Explore features <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          </div>
-          <ul class="clean hero-trust reveal" style="--d:.32s">
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg> AES-256-GCM</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Works offline</li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Free to start</li>
-          </ul>
-        </div>
+<section class="section night" id="security">
+<div class="container">
+<h2 class="wide-title">What stays on your phone, and what doesn’t</h2>
+<p class="lede">“Offline” should mean something. Here is every reason Vaultix goes online.</p>
+<div class="ledger">
+<div class="stays"><h3>Stays on your phone</h3><ul><li>Passwords, usernames and notes</li><li>Two-factor keys</li><li>Cards, IDs and bank details</li><li>Documents, photos and videos</li><li>Your fingerprint, which Android never shares with us</li></ul><p>If you make a Drive backup, an encrypted copy of some items goes to your own Google Drive.</p></div>
+<div class="goes"><h3>Uses the internet</h3><dl><div><dt>Ads</dt><dd>Device data to Google AdMob<span>Free plan</span></dd></div><div><dt>Drive backup</dt><dd>An encrypted file to your own Google Drive<span>If you use it</span></dd></div><div><dt>Leak check</dt><dd>5 characters of a password’s hash<span>If you turn it on</span></dd></div><div><dt>Voice commands</dt><dd>Speech to your phone’s speech service<span>If you use it</span></dd></div><div><dt>Purchases and updates</dt><dd>Handled by Google Play<span>When needed</span></dd></div></dl></div>
+</div>
+<p class="links"><a href="security/">Read how the security works, including its limits</a></p>
+</div>
+</section>
 
-        <div class="hero-visual reveal" style="--d:.2s" aria-hidden="true">
-          <div class="hero-halo"></div>
-          <div class="orbit orbit-1"></div>
-          <div class="orbit orbit-2"></div>
-          <div class="phone hero-phone" id="heroPhone">
-            <img src="assets/screens/home.png" alt="" width="544" height="1117" fetchpriority="high">
-          </div>
-          <div class="chip chip-totp">
-            <div class="chip-label"><svg><use href="#i-shield"/></svg> GitHub · 2FA</div>
-            <div class="totp-row">
-              <div class="totp-code" id="totpCode">482 913</div>
-              <div class="ring"><svg viewBox="0 0 40 40"><circle class="track" cx="20" cy="20" r="16"/><circle class="bar" id="totpBar" cx="20" cy="20" r="16" stroke-dasharray="100.5" stroke-dashoffset="0"/></svg><b id="totpSec">30</b></div>
-            </div>
-          </div>
-          <div class="chip chip-pass">
-            <div class="chip-label"><svg><use href="#i-key"/></svg> Netflix · alex@mail.com</div>
-            <div class="pass-row"><span class="pass-dots">••••••••••••</span><span class="badge-strong">Strong</span></div>
-          </div>
-          <div class="chip chip-lock">
-            <div class="ico"><svg><use href="#i-finger"/></svg></div>
-            <div><strong>Vault unlocked</strong><span>Fingerprint · just now</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
+<section class="section">
+<div class="container fit">
+<div><h2>Is Vaultix right for you?</h2><p>We’d rather you picked the right app than ours.</p><p class="links"><a href="blog/how-to-choose-a-password-manager/">How to choose a password manager</a></p></div>
+<div class="fit-yes"><h3>A good fit if you</h3><ul><li>do most things on one Android phone</li><li>don’t want another online account</li><li>want codes, cards and documents next to your passwords</li><li>will set up a backup</li></ul></div>
+<div class="fit-no"><h3>Look elsewhere if you</h3><ul><li>need the same passwords on a computer</li><li>use an iPhone</li><li>share logins with a team</li><li>need an app with an independent audit</li></ul></div>
+</div>
+</section>
 
-    <!-- Strip -->
-    <div class="strip" aria-hidden="true">
-      <div class="strip-track">
-        <span class="strip-item"><svg><use href="#i-key"/></svg> Passwords</span>
-        <span class="strip-item"><svg><use href="#i-clock"/></svg> 2FA codes</span>
-        <span class="strip-item"><svg><use href="#i-bolt"/></svg> Autofill</span>
-        <span class="strip-item"><svg><use href="#i-wallet"/></svg> Cards &amp; IDs</span>
-        <span class="strip-item"><svg><use href="#i-image"/></svg> Private photos</span>
-        <span class="strip-item"><svg><use href="#i-doc"/></svg> Documents</span>
-        <span class="strip-item"><svg><use href="#i-note"/></svg> Secure notes</span>
-        <span class="strip-item"><svg><use href="#i-radar"/></svg> Leak check</span>
-        <span class="strip-item"><svg><use href="#i-sparkle"/></svg> Generator</span>
-        <span class="strip-item"><svg><use href="#i-key"/></svg> Passwords</span>
-        <span class="strip-item"><svg><use href="#i-clock"/></svg> 2FA codes</span>
-        <span class="strip-item"><svg><use href="#i-bolt"/></svg> Autofill</span>
-        <span class="strip-item"><svg><use href="#i-wallet"/></svg> Cards &amp; IDs</span>
-        <span class="strip-item"><svg><use href="#i-image"/></svg> Private photos</span>
-        <span class="strip-item"><svg><use href="#i-doc"/></svg> Documents</span>
-        <span class="strip-item"><svg><use href="#i-note"/></svg> Secure notes</span>
-        <span class="strip-item"><svg><use href="#i-radar"/></svg> Leak check</span>
-        <span class="strip-item"><svg><use href="#i-sparkle"/></svg> Generator</span>
-      </div>
-    </div>
+<section class="section tint" id="plans">
+<div class="container">
+<h2 class="wide-title">Unlimited passwords, free</h2>
+<div class="table-wrap" tabindex="0" role="group" aria-label="Plans, scroll sideways if needed"><table class="plans"><thead><tr><th scope="col">What you get</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead><tbody>
+<tr><th scope="row">Passwords, autofill and generator</th><td>Unlimited</td><td>Unlimited</td></tr><tr><th scope="row">Import, export and Drive backup</th><td>Included</td><td>Included</td></tr><tr><th scope="row">Two-factor codes</th><td>5</td><td>Unlimited</td></tr><tr><th scope="row">Secure notes</th><td>10</td><td>Unlimited</td></tr><tr><th scope="row">Documents</th><td>25</td><td>Unlimited</td></tr><tr><th scope="row">Cards and IDs</th><td>5</td><td>Unlimited</td></tr><tr><th scope="row">Private photos and videos</th><td>30</td><td>Unlimited</td></tr><tr><th scope="row">Ads</th><td>Yes</td><td>None</td></tr>
+</tbody></table></div>
+<p class="fine">Pro is a monthly or yearly subscription through Google Play, which shows the price for your country. If you stop, everything you saved stays available.</p>
+</div>
+</section>
 
-    <!-- ================= ABOUT ================= -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow reveal">About Vaultix</span>
-          <h2 class="reveal" style="--d:.08s">One vault for <span class="grad-text">everything private.</span></h2>
-        </div>
-        <p class="about-quote reveal">Most people reuse a few passwords, keep 2FA codes in one app, card details in another and ID photos in the gallery. <strong>Vaultix puts all of it in one encrypted place that only opens for you.</strong></p>
-        <div class="about-grid">
-          <article class="about-card spot reveal">
-            <span class="num">01 — STORE</span>
-            <h3>Save it once</h3>
-            <p>Add logins, 2FA accounts, cards, IDs, files and notes, or import passwords from Chrome, Bitwarden, LastPass, 1Password or a CSV file.</p>
-          </article>
-          <article class="about-card spot reveal" style="--d:.1s">
-            <span class="num">02 — PROTECT</span>
-            <h3>Encrypted on your phone</h3>
-            <p>Sensitive details are encrypted with AES-256-GCM before they're saved. The key stays in your phone's secure storage, and the vault opens with your fingerprint or screen lock.</p>
-          </article>
-          <article class="about-card spot reveal" style="--d:.2s">
-            <span class="num">03 — USE</span>
-            <h3>Fill in one tap</h3>
-            <p>Autofill logins in apps and browsers, copy 2FA codes, show a Wi-Fi QR to a guest, and see at a glance which passwords need fixing.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="section">
+<div class="container"><h2 class="wide-title">Learn the basics</h2><div class="posts"><article class="post" data-category="basics" data-search="what is a password manager and how does it work? what the vault is, what unlocks it and what happens when you sign in. password manager, encryption, beginners"><img class="cover" src="assets/covers/what-is-a-password-manager-640.webp" srcset="assets/covers/what-is-a-password-manager-640.webp 640w, assets/covers/what-is-a-password-manager-1200.webp 1200w" sizes="(max-width: 700px) 92vw, 360px" width="1200" height="630" alt="A list of hidden passwords for email, bank, shopping and streaming, opened with one unlock" loading="lazy" decoding="async"><p class="meta">Password basics · 3 min read</p><h3><a href="blog/what-is-a-password-manager/">What is a password manager and how does it work?</a></h3><p>What the vault is, what unlocks it and what happens when you sign in.</p></article><article class="post" data-category="basics" data-search="how to create strong and secure passwords how long is long enough, two methods that work and old rules to ignore. strong passwords, passphrases, nist"><img class="cover" src="assets/covers/how-to-create-strong-passwords-640.webp" srcset="assets/covers/how-to-create-strong-passwords-640.webp 640w, assets/covers/how-to-create-strong-passwords-1200.webp 1200w" sizes="(max-width: 700px) 92vw, 360px" width="1200" height="630" alt="A long random password with letters, numbers and symbols in different colours above a full strength bar" loading="lazy" decoding="async"><p class="meta">Password basics · 3 min read</p><h3><a href="blog/how-to-create-strong-passwords/">How to create strong and secure passwords</a></h3><p>How long is long enough, two methods that work and old rules to ignore.</p></article><article class="post" data-category="accounts" data-search="why reusing passwords is dangerous how one old account can open the others, and the order to fix them in. password reuse, credential stuffing, data breaches"><img class="cover" src="assets/covers/why-reusing-passwords-is-dangerous-640.webp" srcset="assets/covers/why-reusing-passwords-is-dangerous-640.webp 640w, assets/covers/why-reusing-passwords-is-dangerous-1200.webp 1200w" sizes="(max-width: 700px) 92vw, 360px" width="1200" height="630" alt="One reused password with red lines leading to email, bank, shop and work accounts" loading="lazy" decoding="async"><p class="meta">Account safety · 3 min read</p><h3><a href="blog/why-reusing-passwords-is-dangerous/">Why reusing passwords is dangerous</a></h3><p>How one old account can open the others, and the order to fix them in.</p></article></div><p class="links"><a href="blog/">All articles</a></p></div>
+</section>
 
-    <!-- ================= FEATURES ================= -->
-    <section class="section" id="features" style="padding-top:0">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow reveal">Features</span>
-          <h2 class="reveal" style="--d:.08s">Everything a vault <span class="grad-text">should do.</span></h2>
-          <p class="lead reveal" style="--d:.16s">Built for everyday use: fast to open, simple to understand and careful with every detail.</p>
-        </div>
-
-        <div class="bento">
-          <article class="tile xl spot reveal" style="--c:#818cf8">
-            <div class="ico"><svg><use href="#i-bolt"/></svg></div>
-            <h3>Autofill in any app <span class="tag-new">NEW</span></h3>
-            <p>Tap a login box, pick Vaultix and your username and password fill in after your fingerprint. Vaultix offers to save new logins and update changed passwords. Look-alike websites never get a match.</p>
-            <div class="tile-visual">
-              <div class="af-mock" aria-hidden="true">
-                <div class="af-field active"><span class="typed" id="afTyped">alex.morgan@mail.com</span></div>
-                <div class="af-pop"><img src="assets/logos/logo.png" alt=""><div><b>Vaultix</b><br><span>Instagram · alex.morgan</span></div><svg class="fp"><use href="#i-finger"/></svg></div>
-                <div class="af-field">••••••••••••</div>
-              </div>
-            </div>
-          </article>
-
-          <article class="tile spot reveal" style="--c:#34d399; --d:.08s">
-            <div class="ico"><svg><use href="#i-clock"/></svg></div>
-            <h3>Built-in authenticator</h3>
-            <p>Scan a QR code and get 6-digit 2FA codes, linked to the matching login so you copy both from one place.</p>
-            <div class="tile-visual mini-list" aria-hidden="true">
-              <div class="mini-row"><span class="av" style="background:linear-gradient(135deg,#334155,#0f172a)">G</span><span class="meta"><b>GitHub</b><span>alexmorgan-dev</span></span><span class="code" data-mini-code>318 604</span></div>
-              <div class="mini-row"><span class="av" style="background:linear-gradient(135deg,#ef4444,#f59e0b)">G</span><span class="meta"><b>Google</b><span>alex.morgan@mail.com</span></span><span class="code" data-mini-code>927 155</span></div>
-              <div class="mini-row"><span class="av" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">D</span><span class="meta"><b>Discord</b><span>alexm</span></span><span class="code" data-mini-code>044 382</span></div>
-            </div>
-          </article>
-
-          <article class="tile wide spot reveal" style="--c:#ec4899">
-            <div class="ico"><svg><use href="#i-wallet"/></svg></div>
-            <h3>Card &amp; ID wallet <span class="tag-new">NEW</span></h3>
-            <p>Bank cards, UPI, bank accounts, Aadhaar, PAN, passport, driving licence, voter ID and Wi-Fi. Numbers stay hidden until you unlock, card numbers are checked as you type, and you're warned before a document expires.</p>
-            <div class="tile-visual">
-              <div class="wallet-stack" aria-hidden="true">
-                <div class="wcard wcard-3"><div class="chipset"></div><span class="wtype">PASSPORT</span><span class="wnum">P •••• 4821</span><span class="wname">Alex Morgan</span></div>
-                <div class="wcard wcard-2"><span class="wtype">AADHAAR</span><span class="wnum">•••• •••• 7314</span><span class="wname">Alex Morgan</span></div>
-                <div class="wcard wcard-1"><div class="chipset"></div><span class="wtype">VISA</span><span class="wnum">•••• •••• •••• 4242</span><span class="wname">Alex Morgan · 09/29</span></div>
-              </div>
-            </div>
-          </article>
-
-          <article class="tile wide spot reveal" style="--c:#06b6d4; --d:.08s">
-            <div class="ico"><svg><use href="#i-image"/></svg></div>
-            <h3>Private photos &amp; videos <span class="tag-new">NEW</span></h3>
-            <p>Move photos and videos out of your gallery into an encrypted vault, sort them into albums, or take private photos straight into Vaultix. Restore them to the gallery whenever you like.</p>
-            <div class="tile-visual">
-              <div class="gal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-              <div class="gal-lock"><svg aria-hidden="true"><use href="#i-lock"/></svg> Encrypted on this phone</div>
-            </div>
-          </article>
-
-          <article class="tile wide spot reveal" style="--c:#34d399">
-            <div class="ico"><svg><use href="#i-radar"/></svg></div>
-            <h3>Security Center &amp; leak check <span class="tag-new">NEW</span></h3>
-            <p>A live score shows weak, reused, old and leaked passwords and how many logins have 2FA. Turn on the leak check to compare your passwords with known breaches, without ever sending them.</p>
-            <div class="tile-visual">
-              <div class="score" aria-hidden="true">
-                <div class="score-ring"><svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="50"/><circle class="bar" cx="60" cy="60" r="50"/></svg><b>86</b><small>SCORE</small></div>
-                <div class="score-stats">
-                  <div><span><i class="dot" style="background:#34d399"></i>Strong</span><b>24</b></div>
-                  <div><span><i class="dot" style="background:#f59e0b"></i>Reused</span><b>2</b></div>
-                  <div><span><i class="dot" style="background:#f43f5e"></i>Leaked</span><b>0</b></div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="tile wide spot reveal" style="--c:#f59e0b; --d:.08s">
-            <div class="ico"><svg><use href="#i-doc"/></svg></div>
-            <h3>Document vault</h3>
-            <p>Keep PDFs and photos of important papers encrypted, preview them inside the app and share only when you choose.</p>
-            <div class="tile-visual mini-list" aria-hidden="true">
-              <div class="mini-row"><span class="ext pdf">PDF</span><span class="meta"><b>Rental agreement</b><span>2.4 MB · Home</span></span><svg class="lk"><use href="#i-lock"/></svg></div>
-              <div class="mini-row"><span class="ext img">JPG</span><span class="meta"><b>Vaccination certificate</b><span>860 KB · Health</span></span><svg class="lk"><use href="#i-lock"/></svg></div>
-              <div class="mini-row"><span class="ext pdf">PDF</span><span class="meta"><b>Insurance policy 2026</b><span>1.1 MB · Finance</span></span><svg class="lk"><use href="#i-lock"/></svg></div>
-            </div>
-          </article>
-
-          <article class="tile spot reveal" style="--c:#a78bfa">
-            <div class="ico"><svg><use href="#i-sparkle"/></svg></div>
-            <h3>Password generator</h3>
-            <p>Strong, random passwords with the length and characters you want, plus a live strength meter.</p>
-          </article>
-
-          <article class="tile spot reveal" style="--c:#38bdf8; --d:.08s">
-            <div class="ico"><svg><use href="#i-note"/></svg></div>
-            <h3>Secure notes</h3>
-            <p>Recovery codes, PINs, Wi-Fi details and private thoughts, encrypted and organised in folders.</p>
-          </article>
-
-          <article class="tile spot reveal" style="--c:#818cf8; --d:.16s">
-            <div class="ico"><svg><use href="#i-cloud"/></svg></div>
-            <h3>Encrypted backups</h3>
-            <p>Export a passphrase-protected backup file, or back up to the hidden app folder of your own Google Drive.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= GENERATOR DEMO ================= -->
-    <section class="section" id="generator" style="padding-top:0">
-      <div class="container gen">
-        <div>
-          <span class="eyebrow reveal"><svg><use href="#i-sparkle"/></svg> Try it here</span>
-          <h2 class="reveal" style="--d:.08s">Make a password <span class="grad-text">nobody can guess.</span></h2>
-          <p class="lead reveal" style="--d:.16s">This is the same kind of generator that's inside Vaultix. Change the length and characters and watch the strength change.</p>
-          <ul class="clean checklist reveal" style="--d:.24s">
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Truly random.</b> Uses your device's secure random number source.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Clipboard clears itself.</b> In the app, copied passwords are wiped after 30 seconds by default.</span></li>
-            <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><b>Saved in one tap.</b> Generate while adding a login and it's stored encrypted straight away.</span></li>
-          </ul>
-        </div>
-        <div class="gen-card reveal" style="--d:.12s">
-          <div class="gen-out">
-            <output id="genOut" aria-live="polite" aria-label="Generated password"></output>
-            <button class="icon-btn" type="button" id="genRefresh" aria-label="Generate a new password"><svg><use href="#i-refresh"/></svg></button>
-            <button class="icon-btn" type="button" id="genCopy" aria-label="Copy password"><svg><use href="#i-copy"/></svg></button>
-          </div>
-          <div class="meter"><i id="genMeter"></i></div>
-          <div class="meter-label"><span>Strength: <b id="genLabel">—</b></span><span id="genBits" class="mono"></span></div>
-          <div class="gen-controls">
-            <label class="range-row">Length <input type="range" id="genLen" min="8" max="40" value="18"><output id="genLenOut" for="genLen">18</output></label>
-            <div class="toggles">
-              <label class="toggle">Uppercase <input type="checkbox" id="genUpper" checked></label>
-              <label class="toggle">Lowercase <input type="checkbox" id="genLower" checked></label>
-              <label class="toggle">Numbers <input type="checkbox" id="genNum" checked></label>
-              <label class="toggle">Symbols <input type="checkbox" id="genSym" checked></label>
-            </div>
-          </div>
-          <p class="note"><svg aria-hidden="true"><use href="#i-lock"/></svg> Generated in your browser. Nothing is sent or saved.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SECURITY ================= -->
-    <section class="section" id="security" style="padding-top:0">
-      <div class="container">
-        <div class="sec-grid">
-          <div class="layers reveal" aria-hidden="true">
-            <div class="layer layer-1"><span>Fingerprint or screen lock</span></div>
-            <div class="layer layer-2"><span>AES-256-GCM encryption</span></div>
-            <div class="layer layer-3"><span>Key in secure storage</span></div>
-            <div class="layer layer-4"><img src="assets/logos/logo.png" alt=""></div>
-          </div>
-          <div>
-            <span class="eyebrow reveal"><svg><use href="#i-shield"/></svg> Security &amp; privacy</span>
-            <h2 class="reveal" style="--d:.08s">Private by design, <span class="grad-text">not by promise.</span></h2>
-            <p class="lead reveal" style="--d:.16s">Vaultix has no account system and no servers that hold your vault. What you save stays on your phone unless you choose to back it up.</p>
-            <div class="sec-list">
-              <div class="sec-item reveal"><div class="ico"><svg><use href="#i-key"/></svg></div><div><h3>Strong encryption</h3><p>Passwords, usernames, notes, 2FA secrets, card and ID details, documents and private photos are encrypted with AES-256-GCM. Tampered data is detected and rejected.</p></div></div>
-              <div class="sec-item reveal" style="--d:.06s"><div class="ico"><svg><use href="#i-finger"/></svg></div><div><h3>Opens only for you</h3><p>Unlock with your fingerprint or your phone's PIN, pattern or password. The vault locks itself when you leave the app.</p></div></div>
-              <div class="sec-item reveal" style="--d:.12s"><div class="ico"><svg><use href="#i-eye-off"/></svg></div><div><h3>Nothing to peek at</h3><p>Screenshots, screen recording and the recent-apps preview are blocked by default, and copied passwords clear from the clipboard automatically.</p></div></div>
-              <div class="sec-item reveal" style="--d:.18s"><div class="ico"><svg><use href="#i-offline"/></svg></div><div><h3>Works without internet</h3><p>Everything in the vault works offline. The internet is used only for ads on the free plan, purchases, optional Google Drive backup and the optional leak check.</p></div></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="leak reveal">
-          <div>
-            <span class="eyebrow"><svg><use href="#i-radar"/></svg> Leak check, explained</span>
-            <h3 style="margin-top:16px">How Vaultix checks for leaks <span class="grad-text">without sharing your password</span></h3>
-            <p>Your password is turned into a fingerprint called a SHA-1 hash. Only the first 5 characters of that hash go to the Have I Been Pwned service, which sends back every leaked hash that starts the same way. Vaultix compares them on your phone. The check is off until you turn it on.</p>
-            <p>Type something below to see it happen. This page doesn't send anything.</p>
-          </div>
-          <div class="leak-demo">
-            <label for="leakIn" class="sr-only">Try a sample password</label>
-            <input class="leak-input" id="leakIn" type="text" value="P@ssw0rd" autocomplete="off" spellcheck="false" maxlength="64">
-            <div class="leak-step"><span>1 · SHA-1 hash</span><code id="leakHash">…</code></div>
-            <div class="leak-step"><span>2 · Sent</span><code id="leakSent">…</code></div>
-            <div class="leak-step"><span>3 · Kept on phone</span><code id="leakKept">…</code></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= SHOWCASE ================= -->
-    <section class="section" id="showcase" style="padding-top:0">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow reveal">Inside the app</span>
-          <h2 class="reveal" style="--d:.08s">Beautiful, calm, <span class="grad-text">and fast.</span></h2>
-          <p class="lead reveal" style="--d:.16s">Real screens from Vaultix. Pick one to take a look.</p>
-        </div>
-        <div class="show reveal" role="tablist" aria-label="App screens">
-          <div class="show-tabs left">
-            <button class="show-tab" role="tab" aria-selected="true" aria-controls="showStage" data-shot="home"><span class="n">01</span><span><b>Home</b><small>Vault health score and quick actions</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="vault"><span class="n">02</span><span><b>Logins</b><small>Username, password and 2FA together</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="authenticator"><span class="n">03</span><span><b>Authenticator</b><small>Live 2FA codes with countdown</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="generator"><span class="n">04</span><span><b>Generator</b><small>Strong passwords on demand</small></span></button>
-          </div>
-          <div class="show-stage phone" id="showStage" role="tabpanel" aria-live="polite">
-            <img class="on" data-shot="home" src="assets/screens/home.png" alt="Vaultix home screen with a vault health score of 83" width="544" height="1117" loading="lazy">
-            <img data-shot="vault" src="assets/screens/vault.png" alt="A saved GitHub login with its password hidden and a live 2FA code" width="544" height="1117" loading="lazy">
-            <img data-shot="authenticator" src="assets/screens/authenticator.png" alt="Authenticator screen listing 2FA codes" width="544" height="1117" loading="lazy">
-            <img data-shot="generator" src="assets/screens/generator.png" alt="Password generator with length and character options" width="544" height="1117" loading="lazy">
-            <img data-shot="documents" src="assets/screens/documents.png" alt="Encrypted document vault" width="544" height="1117" loading="lazy">
-            <img data-shot="notes" src="assets/screens/notes.png" alt="Secure notes in folders" width="544" height="1117" loading="lazy">
-            <img data-shot="import" src="assets/screens/import.png" alt="Importing passwords from other password managers" width="544" height="1117" loading="lazy">
-            <img data-shot="security" src="assets/screens/security.png" alt="Security settings with auto-lock and screenshot blocking" width="544" height="1117" loading="lazy">
-          </div>
-          <div class="show-tabs right">
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="documents"><span class="n">05</span><span><b>Documents</b><small>Encrypted files you can preview</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="notes"><span class="n">06</span><span><b>Notes</b><small>Private notes, sorted in folders</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="import"><span class="n">07</span><span><b>Import</b><small>Bring passwords from other apps</small></span></button>
-            <button class="show-tab" role="tab" aria-selected="false" aria-controls="showStage" data-shot="security"><span class="n">08</span><span><b>Settings</b><small>Auto-lock, clipboard and privacy</small></span></button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= WHY ================= -->
-    <section class="section" id="why" style="padding-top:0">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow reveal">Why Vaultix</span>
-          <h2 class="reveal" style="--d:.08s">Made for people, <span class="grad-text">not for data.</span></h2>
-        </div>
-        <div class="why-grid">
-          <article class="why spot reveal"><div class="ico"><svg><use href="#i-user-off"/></svg></div><h3>No account, no sign-up</h3><p>Open the app and start. There's no email to register and no Vaultix login that can be stolen.</p></article>
-          <article class="why spot reveal" style="--d:.08s"><div class="ico"><svg><use href="#i-offline"/></svg></div><h3>Offline first</h3><p>On a flight, in a basement or with data off, your passwords and 2FA codes are always there.</p></article>
-          <article class="why spot reveal" style="--d:.16s"><div class="ico"><svg><use href="#i-sparkle"/></svg></div><h3>All-in-one</h3><p>Password manager, authenticator, wallet, document vault, notes and photo vault in a single app.</p></article>
-          <article class="why spot reveal"><div class="ico"><svg><use href="#i-gauge"/></svg></div><h3>Tells you what to fix</h3><p>The Security Center points at weak, reused, old and leaked passwords and takes you straight to them.</p></article>
-          <article class="why spot reveal" style="--d:.08s"><div class="ico"><svg><use href="#i-import"/></svg></div><h3>Easy to switch</h3><p>Import from Chrome, Edge, Bitwarden, LastPass, 1Password or any CSV, with duplicates spotted for you.</p></article>
-          <article class="why spot reveal" style="--d:.16s"><div class="ico"><svg><use href="#i-heart"/></svg></div><h3>Fair free plan</h3><p>Unlimited passwords, import, export and backups are free on every plan. What you save is never locked away.</p></article>
-        </div>
-
-        <div class="plans">
-          <div class="plan reveal">
-            <h3>Free <span class="pill">Forever</span></h3>
-            <p>Everything you need to get organised.</p>
-            <ul class="clean">
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Unlimited passwords, import, export and backups</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Up to 10 two-factor codes, 25 documents and 50 notes</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Up to 5 cards &amp; IDs and 30 private photos or videos</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Autofill, generator and Security Center</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Supported by ads</li>
-            </ul>
-          </div>
-          <div class="plan pro reveal" style="--d:.1s">
-            <h3>Vaultix Pro <span class="pill">Monthly · Yearly · Lifetime</span></h3>
-            <p>For people who keep their whole life in Vaultix.</p>
-            <ul class="clean">
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> No limits on 2FA codes, documents, notes, cards, IDs or private media</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> No ads, and the ads SDK isn't started at all</li>
-              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Everything in Free</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat reveal"><b class="grad-text" data-count="256">0</b><span>bit AES encryption</span></div>
-          <div class="stat reveal" style="--d:.06s"><b class="grad-text" data-count="9">0</b><span>card &amp; ID types</span></div>
-          <div class="stat reveal" style="--d:.12s"><b class="grad-text" data-count="0">0</b><span>accounts to create</span></div>
-          <div class="stat reveal" style="--d:.18s"><b class="grad-text" data-count="30">0</b><span>sec clipboard auto-clear</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= DOWNLOAD ================= -->
-    <section class="section" id="download" style="padding-top:0">
-      <div class="container">
-        <div class="download reveal">
-          <div style="position:relative">
-            <span class="eyebrow">Get Vaultix</span>
-            <h2>Lock it down in <span class="grad-text">under a minute.</span></h2>
-            <p class="lead">Install Vaultix, turn on fingerprint unlock and import your passwords. Your vault is ready before your coffee is.</p>
-            <div class="download-actions">
-              <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.vaultix.password.docs.vault" target="_blank" rel="noopener">
-                <svg aria-hidden="true"><use href="#i-play"/></svg>
-                <span><small>Get it on</small><strong>Google Play</strong></span>
-              </a>
-            </div>
-            <p class="download-meta">Free · Android 8.0 or newer recommended · Optional Pro upgrade</p>
-          </div>
-          <div class="download-visual" aria-hidden="true">
-            <div class="phone"><img src="assets/screens/authenticator.png" alt="" width="544" height="1117" loading="lazy"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= FAQ ================= -->
-    <section class="section" id="faq" style="padding-top:0">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow reveal">FAQ</span>
-          <h2 class="reveal" style="--d:.08s">Questions, <span class="grad-text">answered.</span></h2>
-        </div>
-        <div class="faq">
-          <details class="reveal"><summary>Where are my passwords stored? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>On your phone, in Vaultix's private app storage. Sensitive details are encrypted with AES-256-GCM using a key kept in Android's secure storage. Vaultix has no servers that store your vault.</p></div></details>
-          <details class="reveal"><summary>Do I need to create an account? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>No. There's no sign-up and no Vaultix account. You only sign in with Google if you choose to back up to Google Drive.</p></div></details>
-          <details class="reveal"><summary>What happens if I lose or reset my phone? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Because your vault lives on your phone, you need a backup to get it back. Export an encrypted backup file to somewhere safe, or turn on Google Drive backup. Without a backup, Vaultix can't recover your data, because we never have a copy of it.</p><p>Private photos and videos aren't included in backups, so restore anything important to your gallery before you reset or uninstall.</p></div></details>
-          <details class="reveal"><summary>How does autofill work? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Choose Vaultix as your autofill service in Android settings (the app walks you through it). When you tap a login box, Vaultix suggests matching logins. After you unlock, it fills them in. Vaultix only fills when you pick it and doesn't read what you type in other apps.</p></div></details>
-          <details class="reveal"><summary>Does the leak check send my passwords anywhere? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>No. It sends only the first 5 characters of each password's SHA-1 hash to the Have I Been Pwned service and compares the results on your phone. It's off until you turn it on, and you can turn it off at any time. <a href="#security">See how it works</a>.</p></div></details>
-          <details class="reveal"><summary>Can I import passwords from another app? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Yes. Export a CSV from Chrome, Edge, Google Password Manager, Bitwarden, LastPass, 1Password or most other managers and import it into Vaultix. Duplicates are highlighted before anything is saved. Delete the CSV afterwards, because it isn't encrypted.</p></div></details>
-          <details class="reveal"><summary>Why does the free plan show ads? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Ads from Google AdMob keep the core app free. Ads never see what's in your vault. Where the law requires it, Vaultix asks for your consent first. With Vaultix Pro, the ads SDK isn't started and no ad requests are made.</p></div></details>
-          <details class="reveal"><summary>What makes a strong password? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Length matters most. Use at least 14 random characters with a mix of letters, numbers and symbols, and never reuse a password on two sites. The easiest way is to let Vaultix generate one and remember it for you.</p></div></details>
-          <details class="reveal"><summary>Is Vaultix available on iPhone? <i><svg><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Vaultix is available for Android right now. Features like autofill and the private photo vault are built for Android.</p></div></details>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="brand"><img src="assets/logos/logo.png" alt="" width="36" height="36"><span>Vaultix</span></a>
-          <p>An offline password manager, authenticator and private vault that keeps your most important details encrypted on your phone.</p>
-        </div>
-        <div>
-          <h4>Product</h4>
-          <ul>
-            <li><a href="#features">Features</a></li>
-            <li><a href="#security">Security</a></li>
-            <li><a href="#showcase">Screens</a></li>
-            <li><a href="#download">Download</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            <li><a href="terms-of-service.html">Terms &amp; Conditions</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Support</h4>
-          <ul>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="mailto:appdev.varun@gmail.com">appdev.varun@gmail.com</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Vaultix. All rights reserved.</span>
-        <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
-      </div>
-    </div>
-  </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"><svg aria-hidden="true"><use href="#i-check"/></svg><span></span></div>
-
-  <script src="js/main.js" defer></script>
-  <script src="js/home.js" defer></script>
+<section class="section" id="faq">
+<div class="container faq-split"><div><h2>Before you trust it with your passwords</h2><p class="links"><a href="faq/">All questions</a></p></div><div class="faq-list">
+<details><summary>What happens if I lose my phone?</summary><p>You need a backup. Install Vaultix on a new phone, sign in to the same Google account and restore with your passphrase. Without a backup, nobody can recover the vault, including us.</p></details>
+<details><summary>Can you see my passwords?</summary><p>No. Your vault isn’t sent to us, so there’s nothing for us to look at, reset or hand over.</p></details>
+<details><summary>Is everything backed up?</summary><p>Not everything. Logins, codes, notes, cards and IDs are. Document files, private photos and videos aren’t, so keep another copy of those. <a href="features/backup-and-import/">See the full list</a>.</p></details>
+<details><summary>Can I bring my passwords from Chrome?</summary><p>Yes. Export them as a CSV file and import it in Settings. Bitwarden, LastPass, 1Password and others work too. Delete the file afterwards.</p></details>
+</div></div>
+</section><section class="closing night"><div class="container"><h2>Move your passwords somewhere that locks</h2><p>Start with your email, your bank and the login you always forget.</p><a class="btn btn-main" href="download/" data-cta="home-end">Get Vaultix for Android</a></div></section>
+</main>
+<footer class="foot night">
+<div class="container">
+<div class="foot-grid"><div><a href="./" class="brand"><img src="assets/icons/logo-96.webp" width="36" height="36" alt="">Vaultix</a><p>A password manager for Android that keeps your vault on your phone.</p></div>
+<div><h2>Features</h2><ul><li><a href="features/password-manager/">Password manager</a></li><li><a href="features/autofill/">Autofill</a></li><li><a href="features/authenticator/">Two-factor authenticator</a></li><li><a href="features/security-center/">Security Center</a></li><li><a href="features/offline-password-manager/">Offline password manager</a></li><li><a href="features/backup-and-import/">Backup and import</a></li><li><a href="features/digital-wallet/">Card and ID wallet</a></li><li><a href="features/document-vault/">Document vault</a></li><li><a href="features/secure-notes/">Secure notes</a></li><li><a href="features/private-photo-vault/">Private photo vault</a></li><li><a href="features/voice-assistant/">Vexa voice assistant</a></li></ul></div>
+<div><h2>Learn</h2><ul><li><a href="password-generator/">Free password generator</a></li><li><a href="blog/#basics">Password basics</a></li><li><a href="blog/#accounts">Account safety</a></li><li><a href="blog/#choosing">Choosing a manager</a></li><li><a href="faq/">Questions and answers</a></li></ul></div>
+<div><h2>Vaultix</h2><ul><li><a href="about/">About</a></li><li><a href="security/">Security</a></li><li><a href="download/">Download</a></li><li><a href="support/">Support</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-of-service.html">Terms and Conditions</a></li></ul></div></div>
+<p class="foot-end">© 2026 Vaultix. Google Play and Android are trademarks of Google LLC.</p>
+</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.min.js?v=0feb23fa" defer></script>
+<script src="js/home.min.js?v=5554d696" defer></script>
 </body>
 </html>
